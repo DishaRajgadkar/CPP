@@ -1,0 +1,61 @@
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage
+ALERT: Battery health poor
+ALERT: Over voltage

@@ -1,0 +1,25 @@
+Exception = an error or unexpected 
+situation during program execution
+
+Examples:
+Divide by zero
+invalid output
+file not found
+
+c++ uses 3 keywords and their meaning:
+
+try:- try this code (watch for errors)
+throw:- Signal that an error happened
+catch:- Handle the error
+
+
+
+
+
+
+
+
+
+
+
+
